@@ -1,4 +1,0 @@
-L 261 (C 4): Extra comma is unnecessary.
-L 265 (C 17-23): 'datestr' is not recommended. With appropriate code changes, use 'datetime' instead.
-L 265 (C 25-27): 'now' is not recommended. With appropriate code changes, use 'datetime("now")' instead.
-

@@ -1,1 +1,9 @@
-VS/risultati_Hp30nominale.zip
+# vecchia struttura e archivi (non fanno parte della repo ripulita)
+VS/
+*.zip
+# artefatti di esecuzione MATLAB
+*.log
+*.asv
+ckpt_*.mat
+D2_stage_ridotto.mat
+code/layer2_scenario_cache/
