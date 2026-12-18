@@ -1,0 +1,192 @@
+= Simulation complete | Solver failures: 4/1440 | Unmet totale: 0.0 VM-slot ===
+Dimensione media MIQP risolto per step: 12.5 satelliti (min=7, max=20) su 80 totali
+Energia waste (entro orizzonte, MIQP)  totale: 268255.72 Wh
+Energia short (entro orizzonte, MIQP)  totale: -0.00 Wh
+Standby in eccesso (realizzato)        totale: 2489.00 VM-slot
+Energia scartata per clamp a E_max (realizzata): 141381.63 Wh
+Energia creata dal clamp a E_min (realizzata)  : 0.00 Wh
+
+---- Salute formulazione exact (regime, slot 30-1440) ----
+proj_err   : max=1.86e-05  mediana=1.98e-11  | slot > 1e-6: 34/1410
+frac_fixed : media=69.0%  min=26.3%  max=99.8%
+sat_frac   : media=14.8%  min=0.0%  max=58.1%
+solvertime : media=3.20s  mediana=1.50s  max=60.38s  | slot >30s: 13
+errcode    : nonzero=4/1410  (di cui code 3: 4)
+
+========== DIAGNOSTICA PER POOL ORBITALE (regime, slot 30-1440) ==========
+
+Pool 1 (n_sat=5, vis_frac=0.20):
+  DoD media=0.0341  std=0.0320  range_medio=0.1006
+  Equivalent full cycles medio: 2.790
+  n medio=0.076  utilizzo medio=1.5%
+
+Pool 2 (n_sat=5, vis_frac=0.19):
+  DoD media=0.0399  std=0.0341  range_medio=0.1155
+  Equivalent full cycles medio: 3.023
+  n medio=0.123  utilizzo medio=2.5%
+
+Pool 3 (n_sat=5, vis_frac=0.10):
+  DoD media=0.0381  std=0.0350  range_medio=0.1173
+  Equivalent full cycles medio: 3.005
+  n medio=0.057  utilizzo medio=1.1%
+
+Pool 4 (n_sat=5, vis_frac=0.12):
+  DoD media=0.0348  std=0.0335  range_medio=0.1123
+  Equivalent full cycles medio: 2.892
+  n medio=0.083  utilizzo medio=1.7%
+
+Pool 5 (n_sat=5, vis_frac=0.13):
+  DoD media=0.0112  std=0.0241  range_medio=0.0732
+  Equivalent full cycles medio: 1.563
+  n medio=0.277  utilizzo medio=5.5%
+
+Pool 6 (n_sat=5, vis_frac=0.11):
+  DoD media=0.0205  std=0.0267  range_medio=0.0800
+  Equivalent full cycles medio: 2.262
+  n medio=0.173  utilizzo medio=3.5%
+
+Pool 7 (n_sat=5, vis_frac=0.10):
+  DoD media=0.0346  std=0.0332  range_medio=0.1087
+  Equivalent full cycles medio: 2.852
+  n medio=0.051  utilizzo medio=1.0%
+
+Pool 8 (n_sat=5, vis_frac=0.19):
+  DoD media=0.0392  std=0.0358  range_medio=0.1175
+  Equivalent full cycles medio: 3.048
+  n medio=0.071  utilizzo medio=1.4%
+
+Pool 9 (n_sat=5, vis_frac=0.20):
+  DoD media=0.0172  std=0.0230  range_medio=0.0681
+  Equivalent full cycles medio: 1.857
+  n medio=0.142  utilizzo medio=2.8%
+
+Pool 10 (n_sat=5, vis_frac=0.17):
+  DoD media=0.0233  std=0.0261  range_medio=0.0782
+  Equivalent full cycles medio: 2.248
+  n medio=0.114  utilizzo medio=2.3%
+
+Pool 11 (n_sat=5, vis_frac=0.12):
+  DoD media=0.0366  std=0.0335  range_medio=0.1139
+  Equivalent full cycles medio: 3.024
+  n medio=0.078  utilizzo medio=1.6%
+
+Pool 12 (n_sat=5, vis_frac=0.16):
+  DoD media=0.0357  std=0.0340  range_medio=0.1177
+  Equivalent full cycles medio: 2.985
+  n medio=0.072  utilizzo medio=1.4%
+
+Pool 13 (n_sat=5, vis_frac=0.25):
+  DoD media=0.0263  std=0.0318  range_medio=0.1226
+  Equivalent full cycles medio: 3.007
+  n medio=0.411  utilizzo medio=8.2%
+
+Pool 14 (n_sat=5, vis_frac=0.16):
+  DoD media=0.0214  std=0.0270  range_medio=0.0948
+  Equivalent full cycles medio: 2.413
+  n medio=0.118  utilizzo medio=2.4%
+
+Pool 15 (n_sat=5, vis_frac=0.12):
+  DoD media=0.0390  std=0.0363  range_medio=0.1149
+  Equivalent full cycles medio: 3.025
+  n medio=0.067  utilizzo medio=1.3%
+
+Pool 16 (n_sat=5, vis_frac=0.19):
+  DoD media=0.0411  std=0.0382  range_medio=0.1151
+  Equivalent full cycles medio: 3.127
+  n medio=0.111  utilizzo medio=2.2%
+
+--- Composizione pool nei 0/1410 timeslot con domanda insoddisfatta ---
+  Nessun deficit nel periodo di regime.
+=== GREEDY (Hp=1): simulazione ===
+=== Greedy complete | Solver failures: 0/1440 | Unmet totale: 0.0 VM-slot ===
+Dimensione media MIQP greedy per step: 12.5 satelliti | tempo medio solver: 0.024 s
+
+========== CONFRONTO MPC vs ROUND-ROBIN (regime, slot 30-1440) ==========
+
+[1] Std(DoD) medio nel tempo
+    MPC          : 0.0325
+    Round-robin  : 0.1040
+    Miglioramento: 68.7%
+
+[2] Worst-case DoD e prossimita' a E_min
+    DoD massimo        : MPC=0.1806   RR=0.5000
+    Slot sotto soglia 770 Wh : MPC=0   RR=6677
+
+[3] Jain fairness index (1 = perfettamente equo)
+    MPC          : 0.9989
+    Round-robin  : 0.9878
+
+[4] Numero di eventi (MPC: boot su r | RR: cambi di n)
+    MPC (boot su r) : 1193
+    Round-robin (n) : 5423
+
+[5] Energia sprecata per saturazione a E_max [Wh totali nel periodo]
+    MPC          : 138965.51 Wh
+    Round-robin  : 146695.93 Wh
+
+[6] Domanda non soddisfatta per insufficiente visibilita' [VM-slot totali]
+    MPC          : 0.0
+    Round-robin  : 0.0
+
+[7] Dimensione media del MIQP risolto ad ogni step (satelliti coinvolti)
+    media=12.5 | min=7 | max=20 | su S=80 totali
+
+=========================================================================
+
+========== CONFRONTO MPC vs ROUND-ROBIN (SOLO SATELLITI IN VISIBILITA') ==========
+
+[1bis] Std(DoD) medio nel tempo (solo satelliti visibili allo slot)
+    MPC          : 0.0301
+    Round-robin  : 0.1913
+    Miglioramento: 84.3%
+
+[2bis] Worst-case DoD e prossimita' a E_min (solo satelliti visibili)
+    DoD massimo        : MPC=0.1806   RR=0.5000
+    Slot sotto soglia 770 Wh : MPC=0   RR=5616
+
+[3bis] Jain fairness index (solo satelliti visibili)
+    MPC          : 0.9990
+    Round-robin  : 0.9494
+
+========== CONFRONTO A TRE VIE (vis-only): MPC vs GREEDY(Hp=1) vs RR ==========
+
+[G1] Std(DoD) medio (vis-only)
+    MPC            : 0.0301
+    Greedy (Hp=1)  : 0.1103
+    Round-robin    : 0.1913
+    -> valore anticipazione (MPC vs greedy): 72.7%
+    -> valore energy-aware  (greedy vs RR) : 42.4%
+
+[G2] Jain fairness (vis-only)
+    MPC            : 0.9990
+    Greedy (Hp=1)  : 0.9846
+    Round-robin    : 0.9494
+
+[G3] Worst-case DoD e near-E_min (vis-only)
+    DoD massimo    : MPC=0.1806  Greedy=0.5000  RR=0.5000
+    Slot < 770 Wh   : MPC=0  Greedy=1604  RR=5616
+
+[G4] Boot (stessa regola finestra w) e domanda non servita
+    Boot su r      : MPC=1193  Greedy=1357
+    Unmet [VM-slot]: MPC=0.0  Greedy=0.0  RR=0.0
+    Waste [Wh]     : MPC=138965.5  Greedy=139064.2  RR=146695.9
+================================================================================
+
+=========================================================================
+
+--- Diagnostica r vs n ---
+Eccesso medio di r rispetto al minimo teorico: 0.0000 VM
+Eccesso massimo osservato                    : 1 VM
+Frazione di (satellite,timestep) con eccesso>0: 0.0%
+
+=== SINTESI END-TO-END ===
+  Orizzonte      : 1440 slot da 60 s = 24.0 h
+  lambda         : media 988 tasks/s  [487, 1564]
+  N_demand       : media 10.01  [5, 16]
+  VM allocate    : media 10.01
+  unmet          : media 0.000 VM (0.00% della domanda)
+  slot con unmet : 0 su 1440
+  visibili S_t   : media 12.50  [7, 20]
+
+Salvati: layer1_output.mat, workflow_end_to_end.png
+Per lo studio di ablation del vincolo energetico di Layer 1: layer1_ablation.m

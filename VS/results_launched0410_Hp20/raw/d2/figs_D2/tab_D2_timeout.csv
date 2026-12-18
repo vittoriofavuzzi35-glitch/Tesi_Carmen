@@ -1,0 +1,13 @@
+metric,reduced,full,full_over_reduced
+"slots at time limit (censored)",0,34,NaN
+"slots at time limit [%]",0,2.36111111111111,NaN
+"slots with total time > slot duration",0,35,NaN
+"MIP gap, mean [%]",0.023749216241218,0.0846243371076998,3.56324757196955
+"MIP gap, max [%]",0.0999511347598104,2.03065836416003,20.3165113536714
+"MIP gap at censored slots, mean [%]",NaN,0.927846369014975,NaN
+"MIP gap at censored slots, max [%]",NaN,2.03065836416003,NaN
+"corr(Gurobi time, visible satellites)",0.363702651403928,0.0164024475762665,0.0450985097660176
+"mean l_vis(t) at censored slots",NaN,0.831706528765353,NaN
+"std(DoD) in censored slots",0.046053595122054,0.044530127810255,0.96691968764303
+"std(DoD) in timeout window (+10 slots)",0.0480669660693203,0.0459804451999157,0.956591375740346
+"std(DoD) outside timeout windows",0.0405772055286351,0.04029396013254,0.993019593330664

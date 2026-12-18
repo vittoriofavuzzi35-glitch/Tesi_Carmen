@@ -1,0 +1,3 @@
+L 12 (C 1-5): Value assigned to variable might be unused.
+
+LINT OK

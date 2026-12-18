@@ -1,0 +1,26 @@
+========== T1: RIEPILOGO COMPUTAZIONALE ==========
+punto               S_t  n_bin   n_con  st_p50   st_p95   st_max  cens%  nodes_p50  truncated
+Hp_10_TL60         12.1    120    2048   0.040    0.143    0.302    0.0          1      false
+Hp_20_TL60         12.1    240    4072   0.120    0.352    0.643    0.0          1      false
+Hp_30_TL60         12.1    360    6102   0.442    1.654    5.171    0.0        237      false
+Hp_40_TL60         12.1    480    8104   3.043   12.534   52.415    0.0       1055      false
+Hp_50_TL60         11.5    550    9289  15.953   60.042   60.046   11.8       3216       true
+MIPGap_0.01_TL60   12.1    360    6100   0.834    4.093   10.616    0.0        146      false
+MIPGap_0.0001_TL60   12.1    360    6102   0.852    4.280   12.523    0.0        241      false
+MIPGap_0_TL60      12.1    360    6102   1.080    4.292   12.051    0.0        241      false
+MIPGap_0.0001_TL600   12.1    360    6102   0.724    3.525   13.700    0.0        241      false
+MIPGap_0_TL600     12.1    360    6102   0.620    2.370   13.906    0.0        241      false
+
+========== T2: SETUP SPERIMENTALE ==========
+MATLAB release      : 2025b
+Gurobi              : vedi gurobi_version() nel meta di ogni punto
+Hostname            : WSCARMEN
+Core disponibili    : 16
+Threads (pinnati)   : 4
+TimeLimit operativo : 60 s
+MIPGap nominale     : 0.001
+Presolve            : 2
+Seed (rng/gurobi)   : 42 / 0
+T_sim (sweep)       : 240 slot
+dt_step             : 60 s
+n punti sweep       : 10

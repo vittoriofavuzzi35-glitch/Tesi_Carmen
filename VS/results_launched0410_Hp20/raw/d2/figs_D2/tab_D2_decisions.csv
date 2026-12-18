@@ -1,0 +1,11 @@
+metric,value
+slot con allocazione identica [%],6.45833333333333
+VM servite (totale) - ridotta,14408
+VM servite (totale) - completa,14408
+VM su satelliti non visibili - ridotta,0
+VM su satelliti non visibili - completa,0
+differenze di allocazione per slot (media),4.62083333333333
+RMSE energia sui visibili [Wh],19.5479999965979
+RMSE energia sui visibili [% di E_max],1.77709090878162
+RMSE energia su tutti i satelliti [Wh],10.9551027570929
+massima differenza di energia [Wh],94.4388957575753

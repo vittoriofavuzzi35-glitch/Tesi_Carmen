@@ -1,0 +1,8 @@
+metric,reduced,full,full_over_reduced
+std(DoD) among visible,0.0412358795052627,0.0407940481810184,0.989285269780946
+Jain index (visible),0.998089507936489,0.998096289735794,1.00000679478068
+DoD max (visible),0.212745172681619,0.222157022597017,1.04424001633862
+slots with E < 1.4 E_min,0,0,NaN
+boot count,1165,1158,0.993991416309013
+energy below E_min,0,0,NaN
+unmet demand,0,0,NaN

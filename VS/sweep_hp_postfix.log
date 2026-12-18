@@ -1,0 +1,4311 @@
+[run_sweep_ofat] 5 punti da eseguire (assi: Hp), T_sim=240 t0=1.
+
+===== [run_sweep_ofat] punto 1/5: Hp_10_TL60 =====
+[ensure_scenario] uso cache esistente (scen_dt60_H6p5_T250_default2shell.mat)
+Visibilita' media pool = 12.12 su 80 satelliti (min=7, max=18)
+
+=== LAYER 1 - PARAMETRI DERIVATI DALLO SCENARIO ===
+  S_pool (budget energetico) : 80 satelliti
+  S_vis max (cap spazio ric.): 18 satelliti visibili -> N_VM_cap = 90
+  S_vis media (solo report)  : 12 satelliti visibili
+  P_base                     : 177.0 W  (da p_base_val = 2.950 Wh/slot)
+  P_idle                     : 80.0 W  (da p_standby  = 1.333 Wh/slot)
+  P_peak harvesting          : 390.0 W  (da H_max_val  = 6.50 Wh/slot)
+  P_avg  harvesting          : 275.6 W  (duty cycle implicito = 0.707)
+  Budget VM disponibile      : 7888 W = S_pool*(P_avg - P_base)
+
+=== NORMALIZZAZIONE GLOBALE ===
+  Profit range      : [-0.548248 , 4.211081]
+  Power (var) range : [364.760000 , 7888.212000]
+  Overhead fisso escluso dalla normalizzazione: S_pool*P_base = 14160.0 W
+
+=== LAYER 1 -> DOMANDA N(t) ===
+  Modalita' cap energetico : lambda_bar  (lambda_bar = 500 tasks/s -> N_cap = 92)
+  alpha Layer 1            : 0.50
+  lambda [tasks/s]         : min 491 | media 500 | max 511
+  N_demand [VM]            : min 5 | media 5.0 | max 5
+  Capacita' visibile media  : 60 VM (n_max * S_vis_mean)
+  Slot infeasible          : 0 su 250
+  Slot con cap attivo      : 0 su 250  -> il vincolo energetico non morde:
+     il tradeoff e' portato interamente dall'obiettivo.
+
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 62)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 87)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 107)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 108)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 109)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 110)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 113)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 137)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In <= (line 5)
+In solve_mpc_exact_emax (line 138)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[Warning: Suspect non-symmetry in square constaint <a href="yalmip.github.io/inside/debuggingnonsymmetricsquare">(Learn more)</a> ] 
+[> In constraint (line 82)
+In >= (line 5)
+In solve_mpc_exact_emax (line 149)
+In run_layer2 (line 84)
+In run_sweep_ofat (line 172)] 
+[run_sweep_ofat] punto Hp_10_TL60 completato in 0.7 min (salvato).
+
+===== [run_sweep_ofat] punto 2/5: Hp_20_TL60 =====
+[ensure_scenario] uso cache esistente (scen_dt60_H6p5_T260_default2shell.mat)
+Visibilita' media pool = 12.17 su 80 satelliti (min=7, max=18)
+
+=== LAYER 1 - PARAMETRI DERIVATI DALLO SCENARIO ===
+  S_pool (budget energetico) : 80 satelliti
+  S_vis max (cap spazio ric.): 18 satelliti visibili -> N_VM_cap = 90
+  S_vis media (solo report)  : 12 satelliti visibili
+  P_base                     : 177.0 W  (da p_base_val = 2.950 Wh/slot)
+  P_idle                     : 80.0 W  (da p_standby  = 1.333 Wh/slot)
+  P_peak harvesting          : 390.0 W  (da H_max_val  = 6.50 Wh/slot)
+  P_avg  harvesting          : 275.6 W  (duty cycle implicito = 0.707)
+  Budget VM disponibile      : 7885 W = S_pool*(P_avg - P_base)
+
+=== NORMALIZZAZIONE GLOBALE ===
+  Profit range      : [-0.548248 , 4.211081]
+  Power (var) range : [364.760000 , 7885.140000]
+  Overhead fisso escluso dalla normalizzazione: S_pool*P_base = 14160.0 W
+
+=== LAYER 1 -> DOMANDA N(t) ===
+  Modalita' cap energetico : lambda_bar  (lambda_bar = 500 tasks/s -> N_cap = 92)
+  alpha Layer 1            : 0.50
+  lambda [tasks/s]         : min 491 | media 500 | max 509
+  N_demand [VM]            : min 5 | media 5.0 | max 5
+  Capacita' visibile media  : 60 VM (n_max * S_vis_mean)
+  Slot infeasible          : 0 su 260
+  Slot con cap attivo      : 0 su 260  -> il vincolo energetico non morde:
+     il tradeoff e' portato interamente dall'obiettivo.
+
+[run_sweep_ofat] punto Hp_20_TL60 completato in 1.3 min (salvato).
+
+===== [run_sweep_ofat] punto 3/5: Hp_30_TL60 =====
+[ensure_scenario] uso cache esistente (scen_dt60_H6p5_T270_default2shell.mat)
+Visibilita' media pool = 12.29 su 80 satelliti (min=7, max=18)
+
+=== LAYER 1 - PARAMETRI DERIVATI DALLO SCENARIO ===
+  S_pool (budget energetico) : 80 satelliti
+  S_vis max (cap spazio ric.): 18 satelliti visibili -> N_VM_cap = 90
+  S_vis media (solo report)  : 12 satelliti visibili
+  P_base                     : 177.0 W  (da p_base_val = 2.950 Wh/slot)
+  P_idle                     : 80.0 W  (da p_standby  = 1.333 Wh/slot)
+  P_peak harvesting          : 390.0 W  (da H_max_val  = 6.50 Wh/slot)
+  P_avg  harvesting          : 275.6 W  (duty cycle implicito = 0.707)
+  Budget VM disponibile      : 7892 W = S_pool*(P_avg - P_base)
+
+=== NORMALIZZAZIONE GLOBALE ===
+  Profit range      : [-0.548248 , 4.211081]
+  Power (var) range : [364.760000 , 7891.500000]
+  Overhead fisso escluso dalla normalizzazione: S_pool*P_base = 14160.0 W
+
+=== LAYER 1 -> DOMANDA N(t) ===
+  Modalita' cap energetico : lambda_bar  (lambda_bar = 500 tasks/s -> N_cap = 92)
+  alpha Layer 1            : 0.50
+  lambda [tasks/s]         : min 492 | media 500 | max 510
+  N_demand [VM]            : min 5 | media 5.0 | max 5
+  Capacita' visibile media  : 60 VM (n_max * S_vis_mean)
+  Slot infeasible          : 0 su 270
+  Slot con cap attivo      : 0 su 270  -> il vincolo energetico non morde:
+     il tradeoff e' portato interamente dall'obiettivo.
+
+[run_sweep_ofat] punto Hp_30_TL60 completato in 7.6 min (salvato).
+
+===== [run_sweep_ofat] punto 4/5: Hp_40_TL60 =====
+[ensure_scenario] uso cache esistente (scen_dt60_H6p5_T280_default2shell.mat)
+Visibilita' media pool = 12.32 su 80 satelliti (min=7, max=18)
+
+=== LAYER 1 - PARAMETRI DERIVATI DALLO SCENARIO ===
+  S_pool (budget energetico) : 80 satelliti
+  S_vis max (cap spazio ric.): 18 satelliti visibili -> N_VM_cap = 90
+  S_vis media (solo report)  : 12 satelliti visibili
+  P_base                     : 177.0 W  (da p_base_val = 2.950 Wh/slot)
+  P_idle                     : 80.0 W  (da p_standby  = 1.333 Wh/slot)
+  P_peak harvesting          : 390.0 W  (da H_max_val  = 6.50 Wh/slot)
+  P_avg  harvesting          : 275.6 W  (duty cycle implicito = 0.707)
+  Budget VM disponibile      : 7890 W = S_pool*(P_avg - P_base)
+
+=== NORMALIZZAZIONE GLOBALE ===
+  Profit range      : [-0.548248 , 4.211081]
+  Power (var) range : [364.760000 , 7889.992000]
+  Overhead fisso escluso dalla normalizzazione: S_pool*P_base = 14160.0 W
+
+=== LAYER 1 -> DOMANDA N(t) ===
+  Modalita' cap energetico : lambda_bar  (lambda_bar = 500 tasks/s -> N_cap = 92)
+  alpha Layer 1            : 0.50
+  lambda [tasks/s]         : min 492 | media 500 | max 510
+  N_demand [VM]            : min 5 | media 5.0 | max 5
+  Capacita' visibile media  : 60 VM (n_max * S_vis_mean)
+  Slot infeasible          : 0 su 280
+  Slot con cap attivo      : 0 su 280  -> il vincolo energetico non morde:
+     il tradeoff e' portato interamente dall'obiettivo.
+
+[run_sweep_ofat] punto Hp_40_TL60 completato in 24.4 min (salvato).
+
+===== [run_sweep_ofat] punto 5/5: Hp_50_TL60 =====
+[ensure_scenario] uso cache esistente (scen_dt60_H6p5_T290_default2shell.mat)
+Visibilita' media pool = 12.20 su 80 satelliti (min=7, max=18)
+
+=== LAYER 1 - PARAMETRI DERIVATI DALLO SCENARIO ===
+  S_pool (budget energetico) : 80 satelliti
+  S_vis max (cap spazio ric.): 18 satelliti visibili -> N_VM_cap = 90
+  S_vis media (solo report)  : 12 satelliti visibili
+  P_base                     : 177.0 W  (da p_base_val = 2.950 Wh/slot)
+  P_idle                     : 80.0 W  (da p_standby  = 1.333 Wh/slot)
+  P_peak harvesting          : 390.0 W  (da H_max_val  = 6.50 Wh/slot)
+  P_avg  harvesting          : 275.7 W  (duty cycle implicito = 0.707)
+  Budget VM disponibile      : 7898 W = S_pool*(P_avg - P_base)
+
+=== NORMALIZZAZIONE GLOBALE ===
+  Profit range      : [-0.548248 , 4.211081]
+  Power (var) range : [364.760000 , 7897.592000]
+  Overhead fisso escluso dalla normalizzazione: S_pool*P_base = 14160.0 W
+
+=== LAYER 1 -> DOMANDA N(t) ===
+  Modalita' cap energetico : lambda_bar  (lambda_bar = 500 tasks/s -> N_cap = 92)
+  alpha Layer 1            : 0.50
+  lambda [tasks/s]         : min 492 | media 500 | max 508
+  N_demand [VM]            : min 5 | media 5.0 | max 5
+  Capacita' visibile media  : 60 VM (n_max * S_vis_mean)
+  Slot infeasible          : 0 su 290
+  Slot con cap attivo      : 0 su 290  -> il vincolo energetico non morde:
+     il tradeoff e' portato interamente dall'obiettivo.
+
+[Warning: run_layer2(MPC): wall_budget_s=1500 superato a t=63, run troncata.] 
+[> In run_layer2 (line 50)
+In run_sweep_ofat (line 172)] 
+[run_sweep_ofat] punto Hp_50_TL60 completato in 26.4 min (salvato).
+
+[run_sweep_ofat] sweep completo: 5/5 punti in results/sweep_incremental_postfix.mat.
+
+ans = 
+
+  1ž5 struct array with fields:
+
+    axis
+    level
+    TimeLimit
+    is_nominal
+    key
+    cfg
+    kpi
+    ts
+    meta
+
+EXIT=0
